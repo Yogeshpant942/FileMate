@@ -1,6 +1,8 @@
 # FileMate
 
-A modern, full-stack file management and processing platform built for seamless user experience. Manage, edit, and convert your files efficiently with powerful tools like PDF merging, image handling, background job processing, and cloud storage integration.
+**File Management Platform** — A modern, full-stack file management and processing platform built for seamless user experience. Manage, edit, and convert your files efficiently with powerful tools like PDF merging, image handling, background job processing, and cloud storage integration.
+
+🔗 **Live Demo:** [filemate-1.onrender.com](https://filemate-1.onrender.com/)
 
 ## ✨ Features
 
